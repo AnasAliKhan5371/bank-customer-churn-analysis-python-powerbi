@@ -212,7 +212,7 @@ The Power BI report (`dashboard/bank_customer_churn_analysis.pbix`) has three pa
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/bank-customer-churn-analysis.git
+   git clone https://github.com/<AnasAliKhan5371>/bank-customer-churn-analysis.git
    cd bank-customer-churn-analysis
    ```
 
